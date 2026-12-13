@@ -24,7 +24,11 @@ html, body { margin: 0; }
 body {
   min-height: 100vh;
   padding: 12px;
-  background: var(--pizarron-oscuro);
+  background-color: var(--pizarron-oscuro);
+  background-image: url("fondo.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
   color: var(--tiza);
   font-family: var(--fuente-texto);
   font-size: 17px;
@@ -40,7 +44,7 @@ body {
   max-width: 680px;
   margin: 0 auto;
   padding: 16px;
-  background: var(--pizarron);
+  background: rgba(23, 46, 41, 0.88);   /* semitransparente: deja ver el fondo; baja el 0.88 para ver más la imagen */
   border: 6px solid var(--madera);
   border-radius: 14px;
   box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.25);
