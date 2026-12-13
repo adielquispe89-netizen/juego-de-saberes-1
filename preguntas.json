@@ -12,7 +12,15 @@
         { "pregunta": "¿Cuánto es el 25 % de 200?", "correcta": "50", "incorrectas": ["25", "40", "75"], "explicacion": "25 % es la cuarta parte: 200 ÷ 4 = 50." },
         { "pregunta": "¿Cuánto suman los ángulos interiores de un triángulo?", "correcta": "180°", "incorrectas": ["90°", "270°", "360°"], "explicacion": "En cualquier triángulo suman 180°." },
         { "pregunta": "¿Cuál es la raíz cuadrada de 81?", "correcta": "9", "incorrectas": ["8", "7", "11"], "explicacion": "9 × 9 = 81." },
-        { "pregunta": "¿Cuánto es 3² + 4²?", "correcta": "25", "incorrectas": ["14", "49", "12"], "explicacion": "9 + 16 = 25." }
+        { "pregunta": "¿Cuánto es 3² + 4²?", "correcta": "25", "incorrectas": ["14", "49", "12"], "explicacion": "9 + 16 = 25." },
+        { "pregunta": "¿Cuánto es 15 × 6?", "correcta": "90", "incorrectas": ["80", "96", "85"], "explicacion": "10 × 6 = 60 y 5 × 6 = 30; 60 + 30 = 90." },
+        { "pregunta": "¿Cuántos grados mide un ángulo recto?", "correcta": "90°", "incorrectas": ["45°", "60°", "180°"], "explicacion": "Es el ángulo de la esquina de una hoja." },
+        { "pregunta": "¿Cuánto es la mitad de 250?", "correcta": "125", "incorrectas": ["100", "150", "135"], "explicacion": "250 ÷ 2 = 125." },
+        { "pregunta": "¿Cuál es el siguiente número de la serie 2, 4, 8, 16…?", "correcta": "32", "incorrectas": ["24", "30", "36"], "explicacion": "Cada número es el doble del anterior." },
+        { "pregunta": "¿Cuántos minutos hay en una hora y media?", "correcta": "90", "incorrectas": ["80", "100", "75"], "explicacion": "60 + 30 = 90 minutos." },
+        { "pregunta": "¿Cuánto es 2³?", "correcta": "8", "incorrectas": ["6", "9", "16"], "explicacion": "2 × 2 × 2 = 8." },
+        { "pregunta": "¿Cómo se llama el polígono de 8 lados?", "correcta": "Octágono", "incorrectas": ["Heptágono", "Pentágono", "Decágono"], "explicacion": "«Octo» significa ocho." },
+        { "pregunta": "¿Cuánto es 1 000 − 357?", "correcta": "643", "incorrectas": ["653", "633", "743"], "explicacion": "357 + 643 = 1 000." }
       ]
     },
     {
@@ -26,7 +34,16 @@
         { "pregunta": "¿En qué estado de la materia está el hielo?", "correcta": "Sólido", "incorrectas": ["Líquido", "Gaseoso", "Plasma"], "explicacion": "Es agua congelada." },
         { "pregunta": "¿Cuántos huesos tiene un adulto?", "correcta": "206", "incorrectas": ["106", "306", "412"], "explicacion": "Los bebés nacen con más, pero muchos se fusionan al crecer." },
         { "pregunta": "¿Qué fuerza nos mantiene pegados al suelo?", "correcta": "La gravedad", "incorrectas": ["El magnetismo", "La fricción", "La inercia"], "explicacion": "La Tierra nos atrae hacia su centro." },
-        { "pregunta": "¿Cuál es el animal más grande del planeta?", "correcta": "La ballena azul", "incorrectas": ["El elefante africano", "El tiburón ballena", "La jirafa"], "explicacion": "Puede superar los 25 metros de largo." }
+        { "pregunta": "¿Cuál es el animal más grande del planeta?", "correcta": "La ballena azul", "incorrectas": ["El elefante africano", "El tiburón ballena", "La jirafa"], "explicacion": "Puede superar los 25 metros de largo." },
+        { "pregunta": "¿Qué planeta es famoso por sus anillos?", "correcta": "Saturno", "incorrectas": ["Marte", "Venus", "Mercurio"], "explicacion": "Sus anillos están hechos de hielo y rocas." },
+        { "pregunta": "¿Cuál es el planeta más cercano al Sol?", "correcta": "Mercurio", "incorrectas": ["Venus", "La Tierra", "Marte"], "explicacion": "Es también el más pequeño del Sistema Solar." },
+        { "pregunta": "¿Qué gas necesitamos respirar para vivir?", "correcta": "Oxígeno", "incorrectas": ["Hidrógeno", "Helio", "Neón"], "explicacion": "Lo usan las células para obtener energía." },
+        { "pregunta": "¿A cuántos grados Celsius hierve el agua al nivel del mar?", "correcta": "100 °C", "incorrectas": ["90 °C", "80 °C", "120 °C"], "explicacion": "A 0 °C se congela y a 100 °C hierve." },
+        { "pregunta": "¿Cuántos planetas tiene el Sistema Solar?", "correcta": "8", "incorrectas": ["7", "9", "10"], "explicacion": "Desde Mercurio hasta Neptuno." },
+        { "pregunta": "¿Cuál es el hueso más largo del cuerpo humano?", "correcta": "El fémur", "incorrectas": ["El húmero", "La tibia", "Una costilla"], "explicacion": "Está en el muslo." },
+        { "pregunta": "¿Qué científico formuló la teoría de la relatividad?", "correcta": "Albert Einstein", "incorrectas": ["Isaac Newton", "Galileo Galilei", "Charles Darwin"], "explicacion": "La publicó a comienzos del siglo XX." },
+        { "pregunta": "¿Qué parte de la célula guarda el ADN?", "correcta": "El núcleo", "incorrectas": ["La membrana", "El ribosoma", "La pared celular"], "explicacion": "El núcleo es como el centro de control de la célula." },
+        { "pregunta": "¿Cuál de estos animales es un mamífero?", "correcta": "El delfín", "incorrectas": ["El tiburón", "El pingüino", "El cocodrilo"], "explicacion": "Respira aire, tiene sangre caliente y amamanta a sus crías." }
       ]
     },
     {
@@ -40,7 +57,15 @@
         { "pregunta": "¿Qué civilización construyó las pirámides de Giza?", "correcta": "Los egipcios", "incorrectas": ["Los griegos", "Los persas", "Los incas"], "explicacion": "Son tumbas de faraones, de hace más de 4 000 años." },
         { "pregunta": "¿En qué año comenzó la Primera Guerra Mundial?", "correcta": "1914", "incorrectas": ["1939", "1905", "1918"], "explicacion": "Terminó en 1918." },
         { "pregunta": "¿Qué soberano inca fue capturado por Pizarro en Cajamarca?", "correcta": "Atahualpa", "incorrectas": ["Huayna Cápac", "Túpac Amaru", "Pachacútec"], "explicacion": "Ocurrió en 1532." },
-        { "pregunta": "¿Qué muro dividió una ciudad alemana de 1961 a 1989?", "correcta": "El Muro de Berlín", "incorrectas": ["La Muralla China", "El Muro de Adriano", "El Muro de las Lamentaciones"], "explicacion": "Cayó el 9 de noviembre de 1989." }
+        { "pregunta": "¿Qué muro dividió una ciudad alemana de 1961 a 1989?", "correcta": "El Muro de Berlín", "incorrectas": ["La Muralla China", "El Muro de Adriano", "El Muro de las Lamentaciones"], "explicacion": "Cayó el 9 de noviembre de 1989." },
+        { "pregunta": "¿Quién comandó al ejército que ganó la batalla de Ayacucho en 1824?", "correcta": "Antonio José de Sucre", "incorrectas": ["José de San Martín", "Ramón Castilla", "Simón Bolívar"], "explicacion": "Esa batalla selló la independencia de Sudamérica." },
+        { "pregunta": "¿En qué año llegó el ser humano a la Luna por primera vez?", "correcta": "1969", "incorrectas": ["1959", "1975", "1981"], "explicacion": "Neil Armstrong pisó la Luna con la misión Apolo 11." },
+        { "pregunta": "¿Qué civilización antigua inventó los Juegos Olímpicos?", "correcta": "Los griegos", "incorrectas": ["Los romanos", "Los egipcios", "Los persas"], "explicacion": "Se celebraban en Olimpia, en honor a Zeus." },
+        { "pregunta": "¿Qué pueblo construyó la ciudad de Chichén Itzá?", "correcta": "Los mayas", "incorrectas": ["Los incas", "Los aztecas", "Los toltecas"], "explicacion": "Está en la península de Yucatán, en México." },
+        { "pregunta": "¿Cómo se llama la guerra que enfrentó a Perú y Bolivia contra Chile entre 1879 y 1884?", "correcta": "Guerra del Pacífico", "incorrectas": ["Guerra del Chaco", "Guerra de los Mil Días", "Guerra de la Triple Alianza"], "explicacion": "También se la conoce como la Guerra del Guano y el Salitre." },
+        { "pregunta": "Según la leyenda, ¿quién fundó el Cusco y fue el primer inca?", "correcta": "Manco Cápac", "incorrectas": ["Pachacútec", "Atahualpa", "Huáscar"], "explicacion": "La leyenda dice que salió del lago Titicaca junto a Mama Ocllo." },
+        { "pregunta": "¿En qué año terminó la Segunda Guerra Mundial?", "correcta": "1945", "incorrectas": ["1939", "1944", "1950"], "explicacion": "Empezó en 1939 y terminó en 1945." },
+        { "pregunta": "¿En qué año cayó el Imperio romano de Occidente?", "correcta": "476", "incorrectas": ["395", "800", "1453"], "explicacion": "Se suele marcar con la caída del último emperador, Rómulo Augústulo." }
       ]
     },
     {
@@ -54,7 +79,15 @@
         { "pregunta": "¿Qué cordillera recorre Sudamérica de norte a sur?", "correcta": "Los Andes", "incorrectas": ["Los Alpes", "Las Rocosas", "El Himalaya"], "explicacion": "Es la cordillera más larga del mundo." },
         { "pregunta": "¿Cuál es el país más grande del mundo por superficie?", "correcta": "Rusia", "incorrectas": ["China", "Canadá", "Estados Unidos"], "explicacion": "Ocupa más de 17 millones de km²." },
         { "pregunta": "¿Cuál es el lago navegable más alto del mundo, compartido por Perú y Bolivia?", "correcta": "Titicaca", "incorrectas": ["Poopó", "Junín", "Maracaibo"], "explicacion": "Está a unos 3 800 metros sobre el nivel del mar." },
-        { "pregunta": "¿Cuál es el desierto cálido más grande del mundo?", "correcta": "El Sahara", "incorrectas": ["El Gobi", "El Kalahari", "El de Atacama"], "explicacion": "Ocupa gran parte del norte de África." }
+        { "pregunta": "¿Cuál es el desierto cálido más grande del mundo?", "correcta": "El Sahara", "incorrectas": ["El Gobi", "El Kalahari", "El de Atacama"], "explicacion": "Ocupa gran parte del norte de África." },
+        { "pregunta": "¿Cuál es la capital de Brasil?", "correcta": "Brasilia", "incorrectas": ["Río de Janeiro", "São Paulo", "Salvador"], "explicacion": "Se inauguró en 1960 como capital planificada." },
+        { "pregunta": "¿Cuál es la montaña más alta del mundo sobre el nivel del mar?", "correcta": "El Everest", "incorrectas": ["El K2", "El Kilimanjaro", "El Aconcagua"], "explicacion": "Mide unos 8 849 metros y está en el Himalaya." },
+        { "pregunta": "¿Cuál es el punto más alto de Sudamérica?", "correcta": "El Aconcagua", "incorrectas": ["El Huascarán", "El Illimani", "El Chimborazo"], "explicacion": "Está en Argentina y mide casi 6 960 metros." },
+        { "pregunta": "¿Qué país europeo tiene forma de bota?", "correcta": "Italia", "incorrectas": ["Grecia", "Portugal", "Croacia"], "explicacion": "Se ve muy bien en el mapa." },
+        { "pregunta": "¿Cuál es la capital de Japón?", "correcta": "Tokio", "incorrectas": ["Osaka", "Kioto", "Seúl"], "explicacion": "Es una de las ciudades más pobladas del mundo." },
+        { "pregunta": "¿Qué mar separa el sur de Europa del norte de África?", "correcta": "El Mediterráneo", "incorrectas": ["El Mar Rojo", "El Mar Negro", "El Mar Caspio"], "explicacion": "«Mediterráneo» significa «en medio de las tierras»." },
+        { "pregunta": "¿Cuál es el país más poblado de Sudamérica?", "correcta": "Brasil", "incorrectas": ["Argentina", "Colombia", "Perú"], "explicacion": "Tiene más de 200 millones de habitantes." },
+        { "pregunta": "¿Cuál es el continente más pequeño?", "correcta": "Oceanía", "incorrectas": ["Europa", "Antártida", "África"], "explicacion": "Incluye a Australia, Nueva Zelanda y muchas islas." }
       ]
     },
     {
@@ -70,7 +103,16 @@
         { "pregunta": "¿Qué escritor peruano ganó el Premio Nobel de Literatura en 2010?", "correcta": "Mario Vargas Llosa", "incorrectas": ["César Vallejo", "Ricardo Palma", "José María Arguedas"], "explicacion": "Escribió «La ciudad y los perros» y «Conversación en La Catedral»." },
         { "pregunta": "¿Qué cóctel peruano se prepara con pisco, limón y clara de huevo?", "correcta": "El pisco sour", "incorrectas": ["La chicha morada", "El emoliente", "El chilcano de maracuyá"], "explicacion": "Cada febrero se celebra el Día del Pisco Sour." },
         { "pregunta": "¿Qué ciudad fue la capital del Imperio inca?", "correcta": "Cusco", "incorrectas": ["Lima", "Arequipa", "Puno"], "explicacion": "«Qosqo» significa «ombligo» en quechua." },
-        { "pregunta": "¿En qué región del Perú está el Cañón del Colca?", "correcta": "Arequipa", "incorrectas": ["Cusco", "Piura", "Loreto"], "explicacion": "Allí se pueden ver cóndores andinos volando." }
+        { "pregunta": "¿En qué región del Perú está el Cañón del Colca?", "correcta": "Arequipa", "incorrectas": ["Cusco", "Piura", "Loreto"], "explicacion": "Allí se pueden ver cóndores andinos volando." },
+        { "pregunta": "¿Cuál es el nevado más alto del Perú?", "correcta": "El Huascarán", "incorrectas": ["El Alpamayo", "El Salcantay", "El Ausangate"], "explicacion": "Mide cerca de 6 768 metros y está en Áncash." },
+        { "pregunta": "¿En qué ciudad se celebra la Festividad de la Virgen de la Candelaria?", "correcta": "Puno", "incorrectas": ["Cusco", "Arequipa", "Trujillo"], "explicacion": "Es famosa por sus danzas y trajes de colores." },
+        { "pregunta": "¿Cuál es el ave nacional del Perú?", "correcta": "El gallito de las rocas", "incorrectas": ["El cóndor andino", "El colibrí", "El flamenco"], "explicacion": "Es de color rojo anaranjado y vive en los bosques nublados." },
+        { "pregunta": "¿Qué almirante peruano es llamado el «Caballero de los Mares»?", "correcta": "Miguel Grau", "incorrectas": ["Francisco Bolognesi", "Andrés Avelino Cáceres", "Alfonso Ugarte"], "explicacion": "Comandó el monitor Huáscar en la Guerra del Pacífico." },
+        { "pregunta": "¿Qué ciudad peruana es conocida como la «Ciudad Blanca»?", "correcta": "Arequipa", "incorrectas": ["Trujillo", "Cusco", "Ayacucho"], "explicacion": "Muchos de sus edificios son de sillar, una piedra volcánica blanca." },
+        { "pregunta": "¿Qué baile típico peruano se danza en pareja y con pañuelo?", "correcta": "La marinera", "incorrectas": ["La diablada", "El tango", "El merengue"], "explicacion": "Se baila sobre todo en la costa, y en Trujillo hay un gran concurso nacional." },
+        { "pregunta": "¿Qué bebida peruana de color morado se prepara con maíz morado?", "correcta": "La chicha morada", "incorrectas": ["El emoliente", "El chilcano", "La kola escocesa"], "explicacion": "Lleva piña, canela y clavo de olor." },
+        { "pregunta": "¿Qué ciudad perdida de los incas fue dada a conocer al mundo por Hiram Bingham en 1911?", "correcta": "Machu Picchu", "incorrectas": ["Choquequirao", "Ollantaytambo", "Pisac"], "explicacion": "Hoy es una de las Nuevas Siete Maravillas del Mundo." },
+        { "pregunta": "¿En qué región del Perú está la Reserva Nacional de Paracas?", "correcta": "Ica", "incorrectas": ["Lima", "Piura", "Tacna"], "explicacion": "Allí se pueden ver lobos marinos y aves en las islas Ballestas." }
       ]
     },
     {
@@ -84,7 +126,15 @@
         { "pregunta": "¿Qué signo cierra una pregunta en español?", "correcta": "?", "incorrectas": ["!", ".", ";"], "explicacion": "En español las preguntas se abren con ¿ y se cierran con ?." },
         { "pregunta": "¿Qué tipo de palabra es «rápidamente»?", "correcta": "Adverbio", "incorrectas": ["Adjetivo", "Verbo", "Pronombre"], "explicacion": "Los adverbios en -mente indican cómo se hace algo." },
         { "pregunta": "¿Cuál es un sinónimo de «feliz»?", "correcta": "Contento", "incorrectas": ["Triste", "Cansado", "Enojado"], "explicacion": "Un sinónimo significa casi lo mismo." },
-        { "pregunta": "¿Cuántas sílabas tiene la palabra «murciélago»?", "correcta": "4", "incorrectas": ["3", "5", "2"], "explicacion": "Mur-cié-la-go." }
+        { "pregunta": "¿Cuántas sílabas tiene la palabra «murciélago»?", "correcta": "4", "incorrectas": ["3", "5", "2"], "explicacion": "Mur-cié-la-go." },
+        { "pregunta": "¿Cuál es el plural de «pez»?", "correcta": "Peces", "incorrectas": ["Pezes", "Pezs", "Pecies"], "explicacion": "La z final cambia a c antes de «es»." },
+        { "pregunta": "¿Qué tipo de palabra es «correr»?", "correcta": "Verbo", "incorrectas": ["Sustantivo", "Adjetivo", "Adverbio"], "explicacion": "Los verbos expresan acciones." },
+        { "pregunta": "¿Cuál de estas palabras es aguda?", "correcta": "Canción", "incorrectas": ["Mesa", "Árbol", "Lápiz"], "explicacion": "En «can-ción» la fuerza de voz cae en la última sílaba." },
+        { "pregunta": "¿Cuántas letras tiene el abecedario español?", "correcta": "27", "incorrectas": ["26", "28", "29"], "explicacion": "Son las 26 del alfabeto latino más la ñ." },
+        { "pregunta": "¿Cuál es un sinónimo de «rápido»?", "correcta": "Veloz", "incorrectas": ["Lento", "Pesado", "Débil"], "explicacion": "Los dos significan que algo va a gran velocidad." },
+        { "pregunta": "¿Cuál es el antónimo de «subir»?", "correcta": "Bajar", "incorrectas": ["Saltar", "Correr", "Trepar"], "explicacion": "Un antónimo tiene el significado contrario." },
+        { "pregunta": "¿Qué figura literaria compara dos cosas usando la palabra «como»?", "correcta": "El símil", "incorrectas": ["La metáfora", "La hipérbole", "La personificación"], "explicacion": "Ejemplo: «Rápido como el viento»." },
+        { "pregunta": "¿Cuántas sílabas tiene la palabra «mariposa»?", "correcta": "4", "incorrectas": ["3", "5", "2"], "explicacion": "Ma-ri-po-sa." }
       ]
     },
     {
@@ -98,7 +148,15 @@
         { "pregunta": "¿Qué país es famoso por la Torre Eiffel?", "correcta": "Francia", "incorrectas": ["Italia", "España", "Alemania"], "explicacion": "Está en París y se inauguró en 1889." },
         { "pregunta": "¿Cuál es el idioma más hablado del mundo como lengua materna?", "correcta": "Chino mandarín", "incorrectas": ["Inglés", "Español", "Hindi"], "explicacion": "El español ocupa el segundo lugar." },
         { "pregunta": "¿Cuál es la moneda oficial del Perú?", "correcta": "El sol", "incorrectas": ["El peso", "El dólar", "El real"], "explicacion": "Se divide en 100 céntimos." },
-        { "pregunta": "¿Qué deporte se juega en Wimbledon?", "correcta": "Tenis", "incorrectas": ["Golf", "Críquet", "Rugby"], "explicacion": "Es el torneo de tenis más antiguo, y se juega sobre césped." }
+        { "pregunta": "¿Qué deporte se juega en Wimbledon?", "correcta": "Tenis", "incorrectas": ["Golf", "Críquet", "Rugby"], "explicacion": "Es el torneo de tenis más antiguo, y se juega sobre césped." },
+        { "pregunta": "¿Quién escribió «Don Quijote de la Mancha»?", "correcta": "Miguel de Cervantes", "incorrectas": ["Lope de Vega", "Gabriel García Márquez", "Pablo Neruda"], "explicacion": "Se publicó en dos partes, en 1605 y 1615." },
+        { "pregunta": "¿Cuántas cuerdas tiene una guitarra clásica?", "correcta": "6", "incorrectas": ["4", "5", "7"], "explicacion": "El charango, en cambio, suele tener 10." },
+        { "pregunta": "¿Qué pintor creó «La noche estrellada»?", "correcta": "Vincent van Gogh", "incorrectas": ["Pablo Picasso", "Salvador Dalí", "Claude Monet"], "explicacion": "La pintó en 1889 y hoy está en Nueva York." },
+        { "pregunta": "¿Qué país es famoso por el sushi?", "correcta": "Japón", "incorrectas": ["China", "Corea del Sur", "Tailandia"], "explicacion": "Lleva arroz con vinagre y pescado, algas u otros ingredientes." },
+        { "pregunta": "¿Quién escribió «Cien años de soledad»?", "correcta": "Gabriel García Márquez", "incorrectas": ["Mario Vargas Llosa", "Julio Cortázar", "Isabel Allende"], "explicacion": "Ganó el Premio Nobel de Literatura en 1982." },
+        { "pregunta": "¿En qué país se celebra el famoso Carnaval de Río?", "correcta": "Brasil", "incorrectas": ["Argentina", "México", "Colombia"], "explicacion": "Se celebra en Río de Janeiro, con desfiles de escuelas de samba." },
+        { "pregunta": "¿Qué compositor, ya sordo, escribió la Novena Sinfonía?", "correcta": "Ludwig van Beethoven", "incorrectas": ["Wolfgang Amadeus Mozart", "Johann Sebastian Bach", "Frédéric Chopin"], "explicacion": "Incluye el famoso «Himno a la alegría»." },
+        { "pregunta": "¿Cuántas notas musicales tiene la escala básica?", "correcta": "7", "incorrectas": ["5", "8", "12"], "explicacion": "Do, re, mi, fa, sol, la y si." }
       ]
     },
     {
@@ -114,7 +172,207 @@
         { "pregunta": "¿Cuál es la sede de gobierno de Bolivia, a unos 3 600 metros de altura?", "correcta": "La Paz", "incorrectas": ["Sucre", "Oruro", "Potosí"], "explicacion": "Es una de las capitales de gobierno más altas del mundo." },
         { "pregunta": "¿Qué sitio arqueológico boliviano, cerca del lago Titicaca, tiene la Puerta del Sol?", "correcta": "Tiwanaku", "incorrectas": ["Machu Picchu", "Caral", "Chavín de Huántar"], "explicacion": "Fue el centro de una civilización anterior a los incas." },
         { "pregunta": "¿Qué cerro de Potosí fue famoso por sus minas de plata?", "correcta": "Cerro Rico", "incorrectas": ["Illimani", "Huayna Potosí", "Sajama"], "explicacion": "De allí salió plata durante siglos." },
-        { "pregunta": "¿Qué pequeño instrumento de cuerda es típico de los Andes bolivianos?", "correcta": "El charango", "incorrectas": ["La quena", "La zampoña", "El bombo"], "explicacion": "Tradicionalmente tenía la caja hecha con caparazón de armadillo." }
+        { "pregunta": "¿Qué pequeño instrumento de cuerda es típico de los Andes bolivianos?", "correcta": "El charango", "incorrectas": ["La quena", "La zampoña", "El bombo"], "explicacion": "Tradicionalmente tenía la caja hecha con caparazón de armadillo." },
+        { "pregunta": "¿Cuál de estos idiomas es originario de Bolivia?", "correcta": "Aymara", "incorrectas": ["Náhuatl", "Maya", "Mapudungun"], "explicacion": "El aymara y el quechua son los idiomas originarios más hablados del país." },
+        { "pregunta": "¿Cuál es la ciudad más poblada de Bolivia?", "correcta": "Santa Cruz de la Sierra", "incorrectas": ["La Paz", "Cochabamba", "Sucre"], "explicacion": "Está en el oriente del país y es su gran centro comercial." },
+        { "pregunta": "¿Cuántos departamentos tiene Bolivia?", "correcta": "9", "incorrectas": ["7", "8", "10"], "explicacion": "Entre ellos están La Paz, Cochabamba, Santa Cruz, Oruro y Tarija." },
+        { "pregunta": "¿Cómo se llama la moneda oficial de Bolivia?", "correcta": "El boliviano", "incorrectas": ["El sol", "El guaraní", "El peso"], "explicacion": "Se divide en 100 centavos." },
+        { "pregunta": "¿Qué colores tiene la bandera de Bolivia?", "correcta": "Rojo, amarillo y verde", "incorrectas": ["Rojo, blanco y azul", "Azul, blanco y verde", "Amarillo, azul y rojo"], "explicacion": "Van en tres franjas horizontales, con el escudo en el centro." },
+        { "pregunta": "¿Qué ciudad boliviana es conocida como la «Capital Folklórica» del país?", "correcta": "Oruro", "incorrectas": ["Potosí", "Tarija", "Trinidad"], "explicacion": "Allí se celebra el famoso Carnaval de Oruro." },
+        { "pregunta": "¿Qué nevado emblemático se ve desde la ciudad de La Paz?", "correcta": "El Illimani", "incorrectas": ["El Chimborazo", "El Aconcagua", "El Misti"], "explicacion": "Mide más de 6 400 metros." }
+      ]
+    },
+    {
+      "nombre": "Mundo",
+      "color": "#b08968",
+      "preguntas": [
+        { "pregunta": "¿Cuál es la capital de Francia?", "correcta": "París", "incorrectas": ["Lyon", "Marsella", "Bruselas"], "explicacion": "Está a orillas del río Sena." },
+        { "pregunta": "¿Cuál es la capital de Italia?", "correcta": "Roma", "incorrectas": ["Milán", "Venecia", "Nápoles"], "explicacion": "Se la conoce como la Ciudad Eterna." },
+        { "pregunta": "¿Cuál es la capital de España?", "correcta": "Madrid", "incorrectas": ["Barcelona", "Sevilla", "Valencia"], "explicacion": "Está justo en el centro del país." },
+        { "pregunta": "¿Cuál es la capital de Canadá?", "correcta": "Ottawa", "incorrectas": ["Toronto", "Vancouver", "Montreal"], "explicacion": "Mucha gente cree que es Toronto, pero la capital es Ottawa." },
+        { "pregunta": "¿Cuál es la capital de Australia?", "correcta": "Canberra", "incorrectas": ["Sídney", "Melbourne", "Perth"], "explicacion": "Se construyó como capital para no elegir entre Sídney y Melbourne." },
+        { "pregunta": "¿Cuál es la capital de Egipto?", "correcta": "El Cairo", "incorrectas": ["Alejandría", "Luxor", "Guiza"], "explicacion": "Está a orillas del río Nilo." },
+        { "pregunta": "¿Cuál es la capital de México?", "correcta": "Ciudad de México", "incorrectas": ["Guadalajara", "Monterrey", "Cancún"], "explicacion": "Fue construida sobre la antigua Tenochtitlan, capital azteca." },
+        { "pregunta": "¿Cuál es la capital de Alemania?", "correcta": "Berlín", "incorrectas": ["Múnich", "Fráncfort", "Hamburgo"], "explicacion": "Estuvo dividida por un muro de 1961 a 1989." },
+        { "pregunta": "¿Cuál es la capital de Colombia?", "correcta": "Bogotá", "incorrectas": ["Medellín", "Cali", "Cartagena"], "explicacion": "Está en una meseta a más de 2 600 metros de altura." },
+        { "pregunta": "¿Cuál es la capital de Chile?", "correcta": "Santiago", "incorrectas": ["Valparaíso", "Viña del Mar", "Temuco"], "explicacion": "Está rodeada por la cordillera de los Andes." },
+        { "pregunta": "¿Cuál es la capital de Ecuador?", "correcta": "Quito", "incorrectas": ["Guayaquil", "Cuenca", "Loja"], "explicacion": "Está a unos 2 850 metros de altura." },
+        { "pregunta": "¿En qué país está el Taj Mahal?", "correcta": "India", "incorrectas": ["Pakistán", "Nepal", "Irán"], "explicacion": "Es un mausoleo de mármol blanco construido en el siglo XVII." },
+        { "pregunta": "¿En qué país está el Coliseo romano?", "correcta": "Italia", "incorrectas": ["Grecia", "Francia", "España"], "explicacion": "Allí se celebraban combates de gladiadores." },
+        { "pregunta": "¿Qué país es llamado la «tierra del sol naciente»?", "correcta": "Japón", "incorrectas": ["China", "Corea del Sur", "Tailandia"], "explicacion": "Su nombre en japonés, «Nihon», significa «origen del sol»." },
+        { "pregunta": "¿Cuál es el país más pequeño del mundo?", "correcta": "El Vaticano", "incorrectas": ["Mónaco", "Malta", "San Marino"], "explicacion": "Tiene menos de medio kilómetro cuadrado y está dentro de Roma." },
+        { "pregunta": "¿En qué país se encuentra la Gran Muralla?", "correcta": "China", "incorrectas": ["Japón", "Mongolia", "India"], "explicacion": "Fue construida durante siglos para proteger las fronteras del norte." },
+        { "pregunta": "¿Qué país tiene una bandera blanca con un círculo rojo en el centro?", "correcta": "Japón", "incorrectas": ["Corea del Sur", "Suiza", "China"], "explicacion": "El círculo rojo representa al sol." },
+        { "pregunta": "¿Cuál es el país más grande de África por superficie?", "correcta": "Argelia", "incorrectas": ["Nigeria", "Egipto", "Sudáfrica"], "explicacion": "Gran parte de su territorio es el desierto del Sahara." },
+        { "pregunta": "¿Qué país sudamericano habla portugués?", "correcta": "Brasil", "incorrectas": ["Argentina", "Colombia", "Venezuela"], "explicacion": "Fue colonia de Portugal, no de España." },
+        { "pregunta": "¿Qué país tiene hoy más habitantes?", "correcta": "India", "incorrectas": ["China", "Estados Unidos", "Indonesia"], "explicacion": "India superó a China como el país más poblado en 2023." }
+      ]
+    },
+    {
+      "nombre": "Deportes",
+      "color": "#ff9f1c",
+      "preguntas": [
+        { "pregunta": "¿Cada cuántos años se celebra el Mundial de fútbol?", "correcta": "4", "incorrectas": ["2", "3", "5"], "explicacion": "Los Juegos Olímpicos también se celebran cada cuatro años." },
+        { "pregunta": "¿Cuántos jugadores de un equipo de baloncesto están en la cancha?", "correcta": "5", "incorrectas": ["6", "7", "11"], "explicacion": "Cada equipo juega con cinco jugadores a la vez." },
+        { "pregunta": "¿Qué selección ganó el Mundial de fútbol de 2022?", "correcta": "Argentina", "incorrectas": ["Francia", "Brasil", "Croacia"], "explicacion": "Ganó la final a Francia en los penales, en Catar." },
+        { "pregunta": "¿En qué deporte se usa raqueta y un volante con plumas?", "correcta": "Bádminton", "incorrectas": ["Tenis", "Squash", "Tenis de mesa"], "explicacion": "Al volante se le llama también gallito." },
+        { "pregunta": "¿Cuántos aros tiene el símbolo de los Juegos Olímpicos?", "correcta": "5", "incorrectas": ["4", "6", "7"], "explicacion": "Representan a los cinco continentes unidos." },
+        { "pregunta": "¿Qué deporte practica el español Rafael Nadal?", "correcta": "Tenis", "incorrectas": ["Golf", "Boxeo", "Ciclismo"], "explicacion": "Ganó muchísimas veces el torneo de Roland Garros, sobre arcilla." },
+        { "pregunta": "¿Qué selección ha ganado más Copas del Mundo de fútbol masculino?", "correcta": "Brasil", "incorrectas": ["Alemania", "Argentina", "Italia"], "explicacion": "Ganó cinco veces: 1958, 1962, 1970, 1994 y 2002." },
+        { "pregunta": "¿Cuántos minutos dura un partido de fútbol, sin contar el descuento?", "correcta": "90", "incorrectas": ["60", "80", "100"], "explicacion": "Son dos tiempos de 45 minutos." },
+        { "pregunta": "¿Qué selección ganó la Copa América de 1975?", "correcta": "Perú", "incorrectas": ["Colombia", "Chile", "Brasil"], "explicacion": "Perú ganó la Copa América en 1939 y en 1975." },
+        { "pregunta": "¿En qué deporte se anota un «touchdown»?", "correcta": "Fútbol americano", "incorrectas": ["Béisbol", "Baloncesto", "Hockey"], "explicacion": "Vale 6 puntos." },
+        { "pregunta": "¿En qué país se celebraron los Juegos Olímpicos de 2016?", "correcta": "Brasil", "incorrectas": ["China", "Reino Unido", "Japón"], "explicacion": "Fueron en Río de Janeiro." },
+        { "pregunta": "¿Cuántos kilómetros mide un maratón?", "correcta": "42,195 km", "incorrectas": ["21 km", "30 km", "50 km"], "explicacion": "Es la carrera a pie más famosa de larga distancia." },
+        { "pregunta": "¿Cuántos jugadores de un equipo de vóley están en la cancha?", "correcta": "6", "incorrectas": ["5", "7", "9"], "explicacion": "Tres juegan en la red y tres en la zona de atrás." },
+        { "pregunta": "¿Qué futbolista brasileño era llamado «O Rei» (el Rey)?", "correcta": "Pelé", "incorrectas": ["Maradona", "Messi", "Ronaldinho"], "explicacion": "Ganó tres Mundiales con Brasil." },
+        { "pregunta": "¿En qué país se inventó el fútbol moderno, con sus reglas actuales?", "correcta": "Inglaterra", "incorrectas": ["Brasil", "Italia", "España"], "explicacion": "Sus primeras reglas se escribieron en Londres, en 1863." }
+      ]
+    },
+    {
+      "nombre": "Tecnología",
+      "color": "#2ec4b6",
+      "preguntas": [
+        { "pregunta": "¿Qué significan las siglas «WWW» en una dirección de internet?", "correcta": "World Wide Web", "incorrectas": ["Wide World Wireless", "Web Window World", "World Web Wire"], "explicacion": "Significa «telaraña mundial»." },
+        { "pregunta": "¿Cuál de estos es un buscador de internet?", "correcta": "Google", "incorrectas": ["Word", "Excel", "Paint"], "explicacion": "Los buscadores sirven para encontrar páginas web." },
+        { "pregunta": "¿Qué parte del computador se considera su «cerebro»?", "correcta": "El procesador", "incorrectas": ["El teclado", "La pantalla", "El parlante"], "explicacion": "También se le llama CPU." },
+        { "pregunta": "¿Qué dispositivo se usa para mover el cursor y hacer clic?", "correcta": "El mouse", "incorrectas": ["El teclado", "El monitor", "El parlante"], "explicacion": "En español también se le llama ratón." },
+        { "pregunta": "¿Cuál de estos es un sistema operativo?", "correcta": "Android", "incorrectas": ["Google Chrome", "Microsoft Word", "Instagram"], "explicacion": "Es el sistema operativo de muchos celulares." },
+        { "pregunta": "¿Cuántos bits tiene un byte?", "correcta": "8", "incorrectas": ["4", "10", "16"], "explicacion": "Un bit es un 0 o un 1; ocho de ellos forman un byte." },
+        { "pregunta": "¿Qué lenguaje se usa para dar estructura a una página web?", "correcta": "HTML", "incorrectas": ["CSS", "Python", "SQL"], "explicacion": "CSS se usa después para darle estilo: colores, tamaños y fuentes." },
+        { "pregunta": "¿Quién fundó Microsoft junto con Paul Allen?", "correcta": "Bill Gates", "incorrectas": ["Steve Jobs", "Elon Musk", "Mark Zuckerberg"], "explicacion": "Lo fundaron en 1975." },
+        { "pregunta": "¿Qué empresa creó el iPhone?", "correcta": "Apple", "incorrectas": ["Samsung", "Nokia", "Google"], "explicacion": "Se presentó en 2007." },
+        { "pregunta": "¿Cómo se llama el símbolo @ en español?", "correcta": "Arroba", "incorrectas": ["Asterisco", "Guion bajo", "Almohadilla"], "explicacion": "Se usa en los correos electrónicos." },
+        { "pregunta": "¿Qué significan las siglas «IA»?", "correcta": "Inteligencia artificial", "incorrectas": ["Internet avanzado", "Información automática", "Interfaz analógica"], "explicacion": "Son programas que pueden aprender y resolver tareas." },
+        { "pregunta": "¿Qué significan las siglas «USB»?", "correcta": "Universal Serial Bus", "incorrectas": ["United System Box", "Ultra Speed Battery", "Universal Screen Board"], "explicacion": "Es el conector más usado para dispositivos." },
+        { "pregunta": "¿Cómo se llama el programa que sirve para navegar por internet?", "correcta": "Navegador", "incorrectas": ["Antivirus", "Procesador de texto", "Compilador"], "explicacion": "Chrome, Firefox y Edge son navegadores." },
+        { "pregunta": "¿Qué es un «virus informático»?", "correcta": "Un programa dañino", "incorrectas": ["Una enfermedad de las personas", "Un tipo de pantalla", "Un cable especial"], "explicacion": "Un antivirus ayuda a detectarlo y eliminarlo." }
+      ]
+    },
+    {
+      "nombre": "Inglés",
+      "color": "#9bb1ff",
+      "preguntas": [
+        { "pregunta": "¿Cómo se dice «perro» en inglés?", "correcta": "Dog", "incorrectas": ["Cat", "Bird", "Cow"], "explicacion": "Cat es gato, bird es pájaro y cow es vaca." },
+        { "pregunta": "¿Cómo se dice «gracias» en inglés?", "correcta": "Thank you", "incorrectas": ["Please", "Sorry", "Hello"], "explicacion": "Please es por favor y sorry es perdón." },
+        { "pregunta": "¿Qué color es «red» en inglés?", "correcta": "Rojo", "incorrectas": ["Azul", "Verde", "Amarillo"], "explicacion": "Blue es azul, green es verde y yellow es amarillo." },
+        { "pregunta": "¿Cómo se dice «casa» en inglés?", "correcta": "House", "incorrectas": ["Horse", "Hour", "Hand"], "explicacion": "Horse es caballo y hand es mano." },
+        { "pregunta": "¿Cómo se dice «siete» en inglés?", "correcta": "Seven", "incorrectas": ["Six", "Eleven", "Seventeen"], "explicacion": "Six es seis y eleven es once." },
+        { "pregunta": "¿Qué significa «Good morning»?", "correcta": "Buenos días", "incorrectas": ["Buenas noches", "Buenas tardes", "Hasta luego"], "explicacion": "Good afternoon es buenas tardes y good night es buenas noches." },
+        { "pregunta": "¿Cómo se dice «libro» en inglés?", "correcta": "Book", "incorrectas": ["Pen", "Table", "Bag"], "explicacion": "Pen es lapicero, table es mesa y bag es bolsa." },
+        { "pregunta": "¿Cuál es el plural de «child» en inglés?", "correcta": "Children", "incorrectas": ["Childs", "Childrens", "Childes"], "explicacion": "Es un plural irregular." },
+        { "pregunta": "¿Cómo se dice «agua» en inglés?", "correcta": "Water", "incorrectas": ["Milk", "Juice", "Tea"], "explicacion": "Milk es leche, juice es jugo y tea es té." },
+        { "pregunta": "¿Qué día de la semana es «Friday»?", "correcta": "Viernes", "incorrectas": ["Jueves", "Sábado", "Domingo"], "explicacion": "Thursday es jueves y Saturday es sábado." },
+        { "pregunta": "¿Cómo se dice «escuela» en inglés?", "correcta": "School", "incorrectas": ["Street", "Store", "Shoe"], "explicacion": "Store es tienda y shoe es zapato." },
+        { "pregunta": "¿Cómo se dice «azul» en inglés?", "correcta": "Blue", "incorrectas": ["Black", "Brown", "Green"], "explicacion": "Black es negro, brown es marrón y green es verde." },
+        { "pregunta": "¿Qué significa «What is your name?»?", "correcta": "¿Cómo te llamas?", "incorrectas": ["¿Cuántos años tienes?", "¿Dónde vives?", "¿Cómo estás?"], "explicacion": "Se responde con «My name is…»." },
+        { "pregunta": "¿Cómo se dice «manzana» en inglés?", "correcta": "Apple", "incorrectas": ["Orange", "Banana", "Grape"], "explicacion": "Orange es naranja, banana es plátano y grape es uva." }
+      ]
+    },
+    {
+      "nombre": "Argentina",
+      "color": "#caffbf",
+      "preguntas": [
+        { "pregunta": "¿Qué baile, nacido en la zona del Río de la Plata, es símbolo de Argentina?", "correcta": "El tango", "incorrectas": ["La cumbia", "La marinera", "La salsa"], "explicacion": "Se baila en pareja y también es un género musical." },
+        { "pregunta": "¿Qué famosas cataratas comparten Argentina y Brasil?", "correcta": "Las cataratas del Iguazú", "incorrectas": ["Las cataratas del Niágara", "Las cataratas Victoria", "El Salto Ángel"], "explicacion": "También tocan la frontera con Paraguay." },
+        { "pregunta": "¿Qué infusión típica de Argentina se toma con bombilla?", "correcta": "El mate", "incorrectas": ["El pisco", "El café", "La chicha"], "explicacion": "Se toma en un recipiente pequeño, a veces compartido entre amigos." },
+        { "pregunta": "¿En qué año declaró Argentina su independencia?", "correcta": "1816", "incorrectas": ["1810", "1821", "1825"], "explicacion": "Se declaró en Tucumán el 9 de julio de 1816. La Revolución de Mayo de 1810 inició el proceso." },
+        { "pregunta": "¿Cómo se llaman los jinetes de las pampas argentinas?", "correcta": "Los gauchos", "incorrectas": ["Los llaneros", "Los huasos", "Los vaqueros"], "explicacion": "Cuidaban el ganado a caballo en las grandes llanuras." },
+        { "pregunta": "¿Cómo se llama el glaciar argentino famoso por sus enormes desprendimientos de hielo?", "correcta": "Perito Moreno", "incorrectas": ["Pastoruri", "Grey", "Mer de Glace"], "explicacion": "Está en la Patagonia, en la provincia de Santa Cruz." },
+        { "pregunta": "¿Qué dulce hecho con leche se usa para rellenar los alfajores argentinos?", "correcta": "Dulce de leche", "incorrectas": ["Mermelada de fresa", "Miel de abeja", "Crema pastelera"], "explicacion": "Se prepara cocinando leche con azúcar hasta que se vuelve caramelo." },
+        { "pregunta": "¿Qué escritor argentino escribió «El Aleph»?", "correcta": "Jorge Luis Borges", "incorrectas": ["Julio Cortázar", "Ernesto Sabato", "Roberto Arlt"], "explicacion": "Es uno de los grandes escritores de la lengua española." },
+        { "pregunta": "¿Qué ciudad argentina es llamada la «ciudad del fin del mundo»?", "correcta": "Ushuaia", "incorrectas": ["Bariloche", "Mendoza", "Salta"], "explicacion": "Está en Tierra del Fuego, en el extremo sur." },
+        { "pregunta": "¿Qué cordillera separa a Argentina de Chile?", "correcta": "Los Andes", "incorrectas": ["Los Alpes", "Las Rocosas", "Los Urales"], "explicacion": "Allí está el Aconcagua, la montaña más alta de América." },
+        { "pregunta": "¿Qué provincia argentina es famosa por su vino Malbec?", "correcta": "Mendoza", "incorrectas": ["Misiones", "Chubut", "Tierra del Fuego"], "explicacion": "Está al pie de los Andes y es la región vitivinícola más importante del país." },
+        { "pregunta": "¿Cómo se llama la carne cocinada a la parrilla, típica de Argentina?", "correcta": "El asado", "incorrectas": ["El ceviche", "La pachamanca", "La feijoada"], "explicacion": "Es una comida muy típica para compartir en familia." }
+      ]
+    },
+    {
+      "nombre": "Chile",
+      "color": "#ff5d73",
+      "preguntas": [
+        { "pregunta": "¿Cómo se llama el desierto del norte de Chile, uno de los más secos del mundo?", "correcta": "Atacama", "incorrectas": ["Sechura", "Gobi", "Namib"], "explicacion": "En algunas zonas casi nunca llueve." },
+        { "pregunta": "¿Qué isla chilena es famosa por sus estatuas gigantes llamadas moai?", "correcta": "Isla de Pascua", "incorrectas": ["Chiloé", "Isla Robinson Crusoe", "Isla Navarino"], "explicacion": "Su nombre en lengua rapanui es Rapa Nui." },
+        { "pregunta": "¿Qué poeta chileno ganó el Premio Nobel de Literatura en 1971?", "correcta": "Pablo Neruda", "incorrectas": ["Nicanor Parra", "Vicente Huidobro", "Gabriela Mistral"], "explicacion": "Gabriela Mistral, también chilena, lo ganó antes, en 1945." },
+        { "pregunta": "¿Cómo se llama el baile nacional de Chile, que se baila con pañuelos?", "correcta": "La cueca", "incorrectas": ["La zamba", "El tango", "El merengue"], "explicacion": "Se baila en pareja, sobre todo en las Fiestas Patrias." },
+        { "pregunta": "¿Cuál es la moneda de Chile?", "correcta": "El peso chileno", "incorrectas": ["El sol", "El real", "El guaraní"], "explicacion": "Se usa el símbolo $, igual que en otros países con peso." },
+        { "pregunta": "¿Qué parque nacional chileno es famoso por sus torres de granito en la Patagonia?", "correcta": "Torres del Paine", "incorrectas": ["Tayrona", "Iguazú", "Galápagos"], "explicacion": "Atrae a viajeros de todo el mundo." },
+        { "pregunta": "¿Qué puerto chileno es famoso por sus cerros coloridos y es Patrimonio de la Humanidad?", "correcta": "Valparaíso", "incorrectas": ["Viña del Mar", "Concepción", "Arica"], "explicacion": "Tiene ascensores antiguos que suben por los cerros." },
+        { "pregunta": "¿En qué año proclamó Chile su independencia?", "correcta": "1818", "incorrectas": ["1810", "1816", "1821"], "explicacion": "En 1810 se formó la primera junta de gobierno; la independencia se proclamó en 1818." },
+        { "pregunta": "¿Quién fue el primer director supremo de Chile independiente?", "correcta": "Bernardo O'Higgins", "incorrectas": ["Salvador Allende", "José Miguel Carrera", "Diego Portales"], "explicacion": "Luchó junto a San Martín en el Ejército de los Andes." },
+        { "pregunta": "¿Qué uva, casi desaparecida en Europa, es hoy símbolo del vino chileno?", "correcta": "Carménère", "incorrectas": ["Malbec", "Tempranillo", "Pinot Noir"], "explicacion": "Fue «redescubierta» en Chile en la década de 1990." },
+        { "pregunta": "¿Cómo se llama el estrecho que une los océanos Atlántico y Pacífico en el sur de Chile?", "correcta": "Estrecho de Magallanes", "incorrectas": ["Estrecho de Gibraltar", "Canal de Panamá", "Estrecho de Bering"], "explicacion": "Lleva el nombre del navegante que lo cruzó en 1520." },
+        { "pregunta": "¿Qué característica tiene la forma de Chile en el mapa?", "correcta": "Es larguísimo y angosto", "incorrectas": ["Es redondo", "Es una isla", "Es cuadrado"], "explicacion": "Mide más de 4 000 km de largo, pero en promedio unos 180 km de ancho." }
+      ]
+    },
+    {
+      "nombre": "Colombia",
+      "color": "#ffd23f",
+      "preguntas": [
+        { "pregunta": "¿Qué producto es uno de los más famosos de Colombia en el mundo?", "correcta": "El café", "incorrectas": ["El té", "El mate", "El vino"], "explicacion": "El Eje Cafetero es una región cafetera reconocida por la UNESCO." },
+        { "pregunta": "¿Qué ciudad colombiana es famosa por sus murallas coloniales y su costa en el Caribe?", "correcta": "Cartagena de Indias", "incorrectas": ["Cali", "Medellín", "Bucaramanga"], "explicacion": "Su centro histórico es Patrimonio de la Humanidad." },
+        { "pregunta": "¿Cuál es la flor nacional de Colombia?", "correcta": "La orquídea", "incorrectas": ["La rosa", "El girasol", "El clavel"], "explicacion": "Colombia es uno de los países con más especies de orquídeas." },
+        { "pregunta": "¿Qué ave aparece en el escudo de Colombia?", "correcta": "El cóndor andino", "incorrectas": ["El águila", "El quetzal", "El tucán"], "explicacion": "Es una de las aves voladoras más grandes del mundo." },
+        { "pregunta": "¿Qué ritmo bailable nació en la costa Caribe de Colombia?", "correcta": "La cumbia", "incorrectas": ["El tango", "La marinera", "La diablada"], "explicacion": "Mezcla influencias indígenas, africanas y españolas." },
+        { "pregunta": "¿Qué cantante colombiana es famosa por canciones como «Waka Waka»?", "correcta": "Shakira", "incorrectas": ["Rosalía", "Thalía", "Dua Lipa"], "explicacion": "Nació en Barranquilla." },
+        { "pregunta": "¿Qué plato colombiano lleva frijoles, arroz, chicharrón y huevo frito?", "correcta": "La bandeja paisa", "incorrectas": ["El ajiaco", "El sancocho", "La arepa"], "explicacion": "Es típica de la región de Antioquia." },
+        { "pregunta": "¿Qué ciudad colombiana es llamada la «Ciudad de la Eterna Primavera»?", "correcta": "Medellín", "incorrectas": ["Bogotá", "Cali", "Barranquilla"], "explicacion": "Tiene un clima templado casi todo el año." },
+        { "pregunta": "¿Qué país centroamericano limita con Colombia?", "correcta": "Panamá", "incorrectas": ["Costa Rica", "Nicaragua", "Honduras"], "explicacion": "Hace mucho tiempo era parte de Colombia." },
+        { "pregunta": "¿Qué batalla de 1819 selló la independencia de Colombia?", "correcta": "La batalla de Boyacá", "incorrectas": ["La batalla de Ayacucho", "La batalla de Carabobo", "La batalla de Pichincha"], "explicacion": "La ganó el ejército de Simón Bolívar." },
+        { "pregunta": "¿En qué año comenzó el proceso de independencia de Colombia, que se celebra el 20 de julio?", "correcta": "1810", "incorrectas": ["1819", "1821", "1830"], "explicacion": "Ese día se dio el «Grito de Independencia» en Bogotá." }
+      ]
+    },
+    {
+      "nombre": "Ecuador",
+      "color": "#06d6a0",
+      "preguntas": [
+        { "pregunta": "¿Qué islas de Ecuador son famosas por sus tortugas gigantes y por inspirar a Darwin?", "correcta": "Las islas Galápagos", "incorrectas": ["Las islas Malvinas", "Las islas Canarias", "Las islas Hawái"], "explicacion": "Están en el océano Pacífico, a unos 1 000 km de la costa." },
+        { "pregunta": "¿Por qué se llama «Ecuador» este país?", "correcta": "Porque la línea ecuatorial pasa por su territorio", "incorrectas": ["Por su forma", "Por un río", "Por un antiguo rey"], "explicacion": "Allí está la «Mitad del Mundo», cerca de Quito." },
+        { "pregunta": "¿Cuál es la moneda oficial de Ecuador?", "correcta": "El dólar estadounidense", "incorrectas": ["El sucre", "El sol", "El peso"], "explicacion": "Ecuador adoptó el dólar en el año 2000; antes usaba el sucre." },
+        { "pregunta": "¿Cómo se llama el volcán ecuatoriano de cono casi perfecto, cercano a Quito?", "correcta": "Cotopaxi", "incorrectas": ["Popocatépetl", "Etna", "Fuji"], "explicacion": "Es uno de los volcanes activos más altos del mundo." },
+        { "pregunta": "¿Qué montaña ecuatoriana es el punto de la superficie terrestre más alejado del centro de la Tierra?", "correcta": "Chimborazo", "incorrectas": ["Cotopaxi", "Cayambe", "Antisana"], "explicacion": "La Tierra es más ancha en el ecuador, y el Chimborazo está justo allí." },
+        { "pregunta": "¿Qué fruta es uno de los productos que más exporta Ecuador?", "correcta": "El banano", "incorrectas": ["La manzana", "La uva", "La pera"], "explicacion": "Ecuador es uno de los mayores exportadores de banano del mundo." },
+        { "pregunta": "¿Cómo se llama la sopa ecuatoriana de pescado con yuca y cebolla?", "correcta": "Encebollado", "incorrectas": ["Ajiaco", "Chupe", "Sancocho"], "explicacion": "Se come mucho en la costa, sobre todo en el desayuno." },
+        { "pregunta": "¿Cuál es la ciudad más poblada de Ecuador?", "correcta": "Guayaquil", "incorrectas": ["Quito", "Cuenca", "Ambato"], "explicacion": "Quito es la capital, pero Guayaquil tiene más habitantes." },
+        { "pregunta": "¿Dónde se originaron los famosos «sombreros de Panamá»?", "correcta": "En Ecuador", "incorrectas": ["En Panamá", "En Perú", "En Colombia"], "explicacion": "Se tejen con paja toquilla, sobre todo en Montecristi." },
+        { "pregunta": "¿Qué batalla de 1822 selló la independencia de Ecuador?", "correcta": "La batalla de Pichincha", "incorrectas": ["La batalla de Boyacá", "La batalla de Ayacucho", "La batalla de Junín"], "explicacion": "La dirigió Antonio José de Sucre." },
+        { "pregunta": "¿Cuántas regiones naturales tiene Ecuador?", "correcta": "4", "incorrectas": ["3", "5", "6"], "explicacion": "Son la Costa, la Sierra, la Amazonía y la región Insular (Galápagos)." }
+      ]
+    },
+    {
+      "nombre": "Animales",
+      "color": "#a3b18a",
+      "preguntas": [
+        { "pregunta": "¿Cuál es el animal terrestre más rápido?", "correcta": "El guepardo", "incorrectas": ["El león", "El caballo", "El leopardo"], "explicacion": "Puede pasar de los 100 km/h en carreras cortas." },
+        { "pregunta": "¿Cuál es el animal más alto del mundo?", "correcta": "La jirafa", "incorrectas": ["El elefante", "El avestruz", "El camello"], "explicacion": "Puede medir casi 6 metros." },
+        { "pregunta": "¿Cuántas patas tiene una araña?", "correcta": "8", "incorrectas": ["6", "10", "4"], "explicacion": "Los insectos tienen 6; las arañas no son insectos." },
+        { "pregunta": "¿Cuál es el ave más grande del mundo, que no puede volar?", "correcta": "El avestruz", "incorrectas": ["El pingüino", "El cóndor", "El águila"], "explicacion": "Corre muy rápido, hasta unos 70 km/h." },
+        { "pregunta": "¿Qué animal andino se usa para cargar y da lana y carne?", "correcta": "La llama", "incorrectas": ["El camello", "El burro", "La cabra"], "explicacion": "Es un pariente de la alpaca, la vicuña y el guanaco." },
+        { "pregunta": "¿Cuál de estos animales es capaz de volar de verdad?", "correcta": "El murciélago", "incorrectas": ["La ardilla voladora", "El pingüino", "El delfín"], "explicacion": "Es el único mamífero con alas; la ardilla voladora solo planea." },
+        { "pregunta": "¿Cómo se llama un grupo de lobos?", "correcta": "Manada", "incorrectas": ["Bandada", "Cardumen", "Enjambre"], "explicacion": "Bandada es de aves, cardumen de peces y enjambre de abejas." },
+        { "pregunta": "¿Qué animal marino tiene ocho brazos?", "correcta": "El pulpo", "incorrectas": ["La medusa", "El delfín", "La tortuga"], "explicacion": "Además, tiene tres corazones." },
+        { "pregunta": "¿De qué se alimenta un animal herbívoro?", "correcta": "De plantas", "incorrectas": ["De carne", "De insectos", "De peces"], "explicacion": "La vaca y el caballo son herbívoros." },
+        { "pregunta": "¿Cuál de estos mamíferos pone huevos?", "correcta": "El ornitorrinco", "incorrectas": ["El murciélago", "El canguro", "El delfín"], "explicacion": "Vive en Australia y es uno de los pocos mamíferos que ponen huevos." },
+        { "pregunta": "¿Qué animal se mueve muy despacio y vive en los árboles de la selva?", "correcta": "El perezoso", "incorrectas": ["El jaguar", "El colibrí", "El tapir"], "explicacion": "Pasa casi todo el día colgado de las ramas." },
+        { "pregunta": "¿Cuál es el felino más grande del mundo?", "correcta": "El tigre", "incorrectas": ["El león", "El jaguar", "El leopardo"], "explicacion": "Algunos tigres pasan de los 250 kg." }
+      ]
+    },
+    {
+      "nombre": "Comida",
+      "color": "#ff7f50",
+      "preguntas": [
+        { "pregunta": "¿De qué país es originaria la pizza?", "correcta": "Italia", "incorrectas": ["Francia", "Grecia", "España"], "explicacion": "La pizza napolitana nació en la ciudad de Nápoles." },
+        { "pregunta": "¿De qué fruto se obtiene el chocolate?", "correcta": "Del cacao", "incorrectas": ["Del café", "De la vainilla", "Del maní"], "explicacion": "Los pueblos de América lo usaban desde hace miles de años." },
+        { "pregunta": "¿Qué vitamina abunda en las naranjas y los limones?", "correcta": "Vitamina C", "incorrectas": ["Vitamina A", "Vitamina D", "Vitamina B12"], "explicacion": "Ayuda a defender el cuerpo de las enfermedades." },
+        { "pregunta": "¿Cuál es el ingrediente principal del guacamole?", "correcta": "El aguacate (palta)", "incorrectas": ["El tomate", "El maíz", "El frijol"], "explicacion": "Es un plato típico de México." },
+        { "pregunta": "¿De qué país son típicos los tacos?", "correcta": "México", "incorrectas": ["Perú", "España", "Argentina"], "explicacion": "Se hacen con tortillas de maíz o de trigo." },
+        { "pregunta": "¿Qué alimento se obtiene de la leche fermentada?", "correcta": "El yogur", "incorrectas": ["El pan", "La mermelada", "La gelatina"], "explicacion": "El queso también se hace a partir de la leche." },
+        { "pregunta": "¿Qué cereal es la base de la tortilla mexicana tradicional y de las arepas?", "correcta": "El maíz", "incorrectas": ["El arroz", "El trigo", "La avena"], "explicacion": "El maíz se cultiva en América desde hace miles de años." },
+        { "pregunta": "¿Con qué ingrediente principal se hace el pan?", "correcta": "Harina de trigo", "incorrectas": ["Arroz", "Azúcar", "Leche"], "explicacion": "Se mezcla con agua, sal y levadura." },
+        { "pregunta": "¿Qué cereal andino, muy nutritivo, es llamado «el grano de oro»?", "correcta": "La quinua", "incorrectas": ["El arroz", "La avena", "La cebada"], "explicacion": "Crece en los Andes de Perú y Bolivia." },
+        { "pregunta": "¿Qué fruta es amarilla, alargada y rica en potasio?", "correcta": "El plátano", "incorrectas": ["La fresa", "La manzana", "La uva"], "explicacion": "En algunos países se llama banana." },
+        { "pregunta": "¿Cuál es la especia más cara del mundo?", "correcta": "El azafrán", "incorrectas": ["La pimienta", "La canela", "El orégano"], "explicacion": "Se obtiene de las flores de una planta y se recoge a mano." },
+        { "pregunta": "¿Qué nutriente, abundante en la leche, ayuda a fortalecer los huesos?", "correcta": "El calcio", "incorrectas": ["El hierro", "El sodio", "El potasio"], "explicacion": "Los huesos y los dientes lo necesitan para ser fuertes." }
       ]
     }
   ]

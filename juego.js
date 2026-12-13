@@ -294,7 +294,9 @@ function dibujarRuleta() {
     ctx.textAlign = 'right';
     ctx.textBaseline = 'middle';
     ctx.fillStyle = '#172e29';
-    ctx.font = '800 17px Nunito, system-ui, sans-serif';
+    // Con muchas categorías la letra se achica para que quepa en cada gajo
+    const tamanoLetra = categorias.length > 14 ? 13 : categorias.length > 10 ? 15 : 17;
+    ctx.font = '800 ' + tamanoLetra + 'px Nunito, system-ui, sans-serif';
     ctx.fillText(cat.nombre, radio - 16, 0, radio - 56);
     ctx.restore();
   });

@@ -4,7 +4,9 @@ Juego educativo de preguntas para **2 jugadores por internet**, con una **ruleta
 
 Cada ronda, un jugador gira la ruleta (se turnan). Sale una categoría y los dos responden la misma pregunta. Se ganan 10 puntos por acertar, más hasta 5 puntos extra por responder rápido. Después de 10 rondas gana quien tenga más puntos.
 
-Categorías: Matemáticas, Ciencias, Historia, Geografía, Perú, Lengua, Cultura y Bolivia.
+Categorías: Matemáticas, Ciencias, Historia, Geografía, Perú, Lengua, Cultura, Bolivia, Mundo (países y capitales), Deportes, Tecnología, Inglés, Argentina, Chile, Colombia, Ecuador, Animales y Comida.
+
+Para que no se vea repetitivo: en una misma partida no sale dos veces la misma categoría (mientras haya categorías sin salir) y las preguntas ya usadas no vuelven a salir, ni siquiera en la revancha, hasta que se acaben las de esa categoría.
 
 ## Cómo abrirlo en Visual Studio Code
 
@@ -38,6 +40,7 @@ Para que la otra persona pueda entrar, tiene que poder llegar a tu servidor:
 | Las preguntas, o agregar categorías | `preguntas.json` |
 | Número de rondas, tiempos y puntos | Parte de arriba de `server.js` |
 | Colores y tipografías | Parte de arriba de `public/estilos.css` |
+| Imagen de fondo | `public/fondo.png` (cámbiala por otra con el mismo nombre) |
 | Textos de la pantalla | `public/index.html` y `public/juego.js` |
 | La ruleta | Funciones `iniciarGiro` y `dibujarRuleta` en `public/juego.js` |
 
@@ -56,7 +59,7 @@ Abre `preguntas.json`. Cada categoría es un gajo de la ruleta. Una pregunta se 
 
 - Siempre van **3 respuestas incorrectas**. El orden de las 4 opciones se mezcla solo.
 - `explicacion` es opcional: aparece después de cada pregunta.
-- Para una categoría nueva, copia un bloque completo de categoría y cambia el `nombre`, el `color` y las preguntas. La ruleta se ajusta sola. Con más de 10 categorías los nombres quedan apretados.
+- Para una categoría nueva, copia un bloque completo de categoría y cambia el `nombre`, el `color` y las preguntas. La ruleta se ajusta sola y la letra se achica cuando hay muchas categorías (hasta unas 20 se leen bien).
 - Guarda el archivo y empieza una partida nueva. No hace falta reiniciar el servidor. Si el archivo tiene un error, la terminal lo avisa y se usa la última versión buena.
 
 ## Cómo está hecho

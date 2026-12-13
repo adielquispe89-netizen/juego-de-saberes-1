@@ -165,7 +165,9 @@ function unirseASala(datos) {
 
 function empezarPartida(sala) {
   sala.banco = bancoActual();
-  sala.usadas = {};
+  // Las preguntas ya usadas (sala.usadas) se recuerdan entre partidas de la misma sala,
+  // así en la revancha no vuelven a salir las mismas preguntas.
+  sala.categoriasSalidas = new Set();   // categorías que ya salieron en esta partida
   sala.ronda = 0;
   sala.jugadores.forEach((j) => { j.puntos = 0; });
   siguienteRonda(sala);
@@ -185,17 +187,36 @@ function siguienteRonda(sala) {
   transmitir(sala);
 }
 
+// Elige una categoría que todavía no haya salido en esta partida.
+// Cuando ya salieron todas, se vuelve a empezar (sin repetir la última).
+function elegirCategoria(sala) {
+  const todas = sala.banco.map((_, i) => i);
+  let libres = todas.filter((i) => !sala.categoriasSalidas.has(i));
+  if (libres.length === 0) {
+    const ultima = sala.ultimaCategoria;
+    sala.categoriasSalidas.clear();
+    libres = todas.filter((i) => i !== ultima);
+    if (libres.length === 0) libres = todas;
+  }
+  const indice = libres[Math.floor(Math.random() * libres.length)];
+  sala.categoriasSalidas.add(indice);
+  sala.ultimaCategoria = indice;
+  return indice;
+}
+
 function elegirPregunta(sala, indiceCategoria) {
   const categoria = sala.banco[indiceCategoria];
-  if (!sala.usadas[indiceCategoria]) sala.usadas[indiceCategoria] = new Set();
-  const usadas = sala.usadas[indiceCategoria];
-  let libres = categoria.preguntas.map((_, i) => i).filter((i) => !usadas.has(i));
+  // Se guarda el texto de la pregunta (no su posición), así sigue funcionando
+  // aunque edites preguntas.json entre partidas.
+  if (!sala.usadas[categoria.nombre]) sala.usadas[categoria.nombre] = new Set();
+  const usadas = sala.usadas[categoria.nombre];
+  let libres = categoria.preguntas.map((_, i) => i).filter((i) => !usadas.has(categoria.preguntas[i].pregunta));
   if (libres.length === 0) {          // ya salieron todas: se vuelve a empezar
     usadas.clear();
     libres = categoria.preguntas.map((_, i) => i);
   }
   const elegida = libres[Math.floor(Math.random() * libres.length)];
-  usadas.add(elegida);
+  usadas.add(categoria.preguntas[elegida].pregunta);
   const p = categoria.preguntas[elegida];
   const opciones = mezclar([p.correcta, ...p.incorrectas]);   // el orden cambia cada vez
   return {
@@ -210,7 +231,7 @@ function elegirPregunta(sala, indiceCategoria) {
 
 function girar(sala) {
   if (sala.fase !== 'girar') return;
-  const indice = Math.floor(Math.random() * sala.banco.length);
+  const indice = elegirCategoria(sala);
   sala.pregunta = elegirPregunta(sala, indice);
   sala.giro = {
     indice,                                          // categoría donde cae la ruleta
